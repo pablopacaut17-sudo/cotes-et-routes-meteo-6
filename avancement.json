@@ -2450,20 +2450,157 @@
    2002,
    2001,
    2000
+  ],
+  "RJER": [
+   2026
+  ],
+  "OYRN": [
+   2024,
+   2023,
+   2022,
+   2021,
+   2020,
+   2019,
+   2018,
+   2017,
+   2016
+  ],
+  "ZSRZ": [
+   2026
+  ],
+  "VORY": [
+   2015,
+   2014,
+   2013,
+   2012,
+   2011,
+   2010,
+   2009,
+   2008,
+   2007,
+   2006,
+   2005,
+   2004,
+   2003,
+   2002,
+   2001,
+   2000
+  ],
+  "VGRJ": [
+   2026
+  ],
+  "WASN": [
+   2026
+  ],
+  "OIKR": [
+   2006,
+   2005,
+   2004,
+   2003,
+   2002,
+   2001,
+   2000
+  ],
+  "WIEB": [
+   2026
+  ],
+  "ZURK": [
+   2026
+  ],
+  "ZBYZ": [
+   2026
+  ],
+  "YROM": [
+   2026
+  ],
+  "HEMA": [
+   2008,
+   2006,
+   2005,
+   2004,
+   2002,
+   2001,
+   2000
+  ],
+  "VCCC": [
+   2018,
+   2017,
+   2016,
+   2015,
+   2014,
+   2013,
+   2012,
+   2011,
+   2010,
+   2002
+  ],
+  "LUKK": [
+   2006
+  ],
+  "PFMP": [
+   2026
+  ],
+  "USTJ": [
+   2026
+  ],
+  "MNCI": [
+   2026
+  ],
+  "RORY": [
+   2016,
+   2015,
+   2014,
+   2013,
+   2012,
+   2011,
+   2010,
+   2009,
+   2008,
+   2007,
+   2006,
+   2005,
+   2004,
+   2003,
+   2002,
+   2001,
+   2000
+  ],
+  "AGGR": [
+   2026
+  ],
+  "GLRB": [
+   2008,
+   2006,
+   2005,
+   2004,
+   2003,
+   2002,
+   2001,
+   2000
+  ],
+  "VTUV": [
+   2004,
+   2002,
+   2001,
+   2000
+  ],
+  "SBRD": [
+   2026
   ]
  },
  "source": "Iowa Environmental Mesonet (Iowa State University), archive ASOS/METAR, accès libre",
  "aeroports_prevus": 600,
- "aeroports_ranges": 349,
- "aeroports_restants": 27,
- "restants": 27,
- "fichiers": 7979,
- "bulletins": 65872368,
- "taille_mo": 855.8,
+ "aeroports_ranges": 363,
+ "aeroports_restants": 0,
+ "restants": 0,
+ "fichiers": 8278,
+ "bulletins": 68223302,
+ "taille_mo": 888.2,
  "plein": false,
  "sans_donnees": [
   "AGGM",
   "AGGO",
+  "AGGR",
   "AGGT",
   "AGOB",
   "AGRM",
@@ -2515,6 +2652,7 @@
   "LPPM",
   "MBNC",
   "MKBS",
+  "MNCI",
   "MPEJ",
   "MPPD",
   "MPRA",
@@ -2543,10 +2681,12 @@
   "PAML",
   "PAOB",
   "PAPK",
+  "PFMP",
   "PHMU",
   "RCFG",
   "RCMT",
   "RJEO",
+  "RJER",
   "RJNO",
   "RJTQ",
   "RPMO",
@@ -2559,6 +2699,7 @@
   "SAZO",
   "SBMY",
   "SBPO",
+  "SBRD",
   "SBSI",
   "SKNQ",
   "SMMO",
@@ -2587,10 +2728,12 @@
   "USMM",
   "USMU",
   "USRO",
+  "USTJ",
   "UUYP",
   "UWPP",
   "UZTZ",
   "VAND",
+  "VGRJ",
   "VLOS",
   "VNPK",
   "VNPR",
@@ -2615,6 +2758,7 @@
   "WAMH",
   "WAPN",
   "WARA",
+  "WASN",
   "WATC",
   "WAUU",
   "WBGI",
@@ -2623,6 +2767,7 @@
   "WBGW",
   "WBMU",
   "WIDO",
+  "WIEB",
   "WIKK",
   "WIOG",
   "WIOP",
@@ -2658,10 +2803,12 @@
   "YPOD",
   "YRMD",
   "YRNG",
+  "YROM",
   "YSHK",
   "YYKI",
   "ZBAR",
   "ZBMZ",
+  "ZBYZ",
   "ZBZL",
   "ZGMX",
   "ZGZH",
@@ -2673,12 +2820,14 @@
   "ZPNL",
   "ZSLG",
   "ZSLY",
+  "ZSRZ",
   "ZUAL",
   "ZULA",
   "ZULZ",
   "ZUMY",
   "ZUNC",
   "ZUNZ",
+  "ZURK",
   "ZUZH",
   "ZWNL",
   "ZWSC",
@@ -2687,6 +2836,6 @@
   "ZYMH",
   "ZYQQ"
  ],
- "maj": "2026-12-09 19:29 UTC",
- "etat": "rattrapage en cours"
+ "maj": "2026-12-09 20:42 UTC",
+ "etat": "complet"
 }
