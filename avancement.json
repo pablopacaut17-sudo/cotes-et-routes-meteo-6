@@ -2595,7 +2595,7 @@
  "restants": 0,
  "fichiers": 8278,
  "bulletins": 68223302,
- "taille_mo": 890.3,
+ "taille_mo": 890.4,
  "plein": false,
  "sans_donnees": [
   "AGGM",
@@ -2836,6 +2836,6 @@
   "ZYMH",
   "ZYQQ"
  ],
- "maj": "2026-12-26 01:16 UTC",
+ "maj": "2026-12-26 01:25 UTC",
  "etat": "complet"
 }
