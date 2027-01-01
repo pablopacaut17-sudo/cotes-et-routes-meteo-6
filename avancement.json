@@ -92,7 +92,8 @@
    2003,
    2002,
    2001,
-   2000
+   2000,
+   2027
   ],
   "RPVJ": [
    2026
@@ -2596,8 +2597,8 @@
  "source": "Iowa Environmental Mesonet (Iowa State University), archive ASOS/METAR, accès libre",
  "aeroports_prevus": 600,
  "aeroports_ranges": 363,
- "aeroports_restants": 127,
- "restants": 127,
+ "aeroports_restants": 126,
+ "restants": 126,
  "fichiers": 8511,
  "bulletins": 68223321,
  "taille_mo": 891.1,
@@ -2841,6 +2842,6 @@
   "ZYMH",
   "ZYQQ"
  ],
- "maj": "2027-01-01 15:08 UTC",
+ "maj": "2027-01-01 17:43 UTC",
  "etat": "rattrapage en cours"
 }
