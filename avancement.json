@@ -39,7 +39,8 @@
    2004,
    2003,
    2002,
-   2000
+   2000,
+   2027
   ],
   "ZULA": [
    2026
@@ -2592,9 +2593,9 @@
  "source": "Iowa Environmental Mesonet (Iowa State University), archive ASOS/METAR, accès libre",
  "aeroports_prevus": 600,
  "aeroports_ranges": 363,
- "aeroports_restants": 292,
- "restants": 292,
- "fichiers": 8348,
+ "aeroports_restants": 131,
+ "restants": 131,
+ "fichiers": 8508,
  "bulletins": 68223309,
  "taille_mo": 891.1,
  "plein": false,
@@ -2837,6 +2838,6 @@
   "ZYMH",
   "ZYQQ"
  ],
- "maj": "2027-01-01 07:30 UTC",
+ "maj": "2027-01-01 10:01 UTC",
  "etat": "rattrapage en cours"
 }
